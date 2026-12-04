@@ -1,2 +1,2 @@
-# pritishchandak-profile
+# pritish-portfolio
 This page represent Pritish Chandak profile to showcase careere
