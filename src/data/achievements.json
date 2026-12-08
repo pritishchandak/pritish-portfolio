@@ -1,0 +1,156 @@
+[
+  {
+    "id": "rai-lifecycle-frameworks",
+    "title": "POC-to-production evaluation and lifecycle standards",
+    "description": "Established POC-to-production evaluation frameworks and post-deployment model lifecycle standards (monitoring, drift detection, retraining triggers).",
+    "type": "delivery",
+    "employmentId": "john-deere",
+    "projectId": "rai-tooling",
+    "expertiseIds": ["artificial-intelligence", "product-management"],
+    "skillIds": ["model-lifecycle", "responsible-ai"],
+    "sources": ["rai-resume"]
+  },
+  {
+    "id": "governance-forums",
+    "title": "Architecture and RAI governance forums",
+    "description": "Established ARBs, TDRs and executive-level briefings on RAI compliance posture and investment prioritisation.",
+    "type": "governance",
+    "employmentId": "john-deere",
+    "projectId": "rai-governance-architecture",
+    "expertiseIds": ["enterprise-architecture", "technology-leadership", "artificial-intelligence"],
+    "skillIds": ["enterprise-architecture-governance", "executive-communication"],
+    "sources": ["rai-resume"]
+  },
+  {
+    "id": "reference-architectures-promoted",
+    "title": "Reusable reference architectures and delivery playbooks",
+    "description": "Defined and promoted reusable reference architectures and delivery playbooks, including cloud governance patterns for approval-ready, traceable AI deployments.",
+    "type": "delivery",
+    "employmentId": "john-deere",
+    "projectId": "rai-governance-architecture",
+    "expertiseIds": ["enterprise-architecture", "cloud-architecture", "platform-engineering"],
+    "skillIds": ["reference-architecture", "cloud-landing-zones"],
+    "sources": ["rai-resume"]
+  },
+  {
+    "id": "aquaeasy-delivery",
+    "title": "AquaEasy IoT delivered from greenfield to production",
+    "description": "Architected and delivered the AquaEasy IoT solution from greenfield to production on Azure.",
+    "type": "delivery",
+    "employmentId": "bosch",
+    "projectId": "aquaeasy",
+    "expertiseIds": ["solution-architecture", "artificial-intelligence", "cloud-architecture"],
+    "skillIds": ["solution-design", "iot-architecture"],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "aquaeasy-award",
+    "title": "Award recognition for AquaEasy IoT",
+    "description": "Recognised with an award within Bosch for work on the AquaEasy IoT project.",
+    "type": "recognition",
+    "employmentId": "bosch",
+    "projectId": "aquaeasy",
+    "expertiseIds": ["solution-architecture"],
+    "skillIds": [],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "dbs-seed-adoption",
+    "title": "SEED scaffold adopted organisation-wide",
+    "description": "Designed a reusable scaffold (Angular UI library, microservice patterns, generic CI/CD pipeline) that was adopted organisation-wide at the client.",
+    "type": "delivery",
+    "employmentId": "capgemini",
+    "projectId": "dbs-seed",
+    "expertiseIds": ["platform-engineering", "enterprise-architecture", "engineering-excellence"],
+    "skillIds": ["reference-architecture", "developer-experience"],
+    "sources": ["rai-resume"]
+  },
+  {
+    "id": "credit-agricole-bau",
+    "title": "Cloud migration without disturbing business-as-usual",
+    "description": "Architected a legacy-to-cloud migration that did not disturb business-as-usual operations.",
+    "type": "delivery",
+    "employmentId": "capgemini",
+    "projectId": "credit-agricole-migration",
+    "expertiseIds": ["cloud-architecture", "digital-transformation"],
+    "skillIds": ["cloud-migration", "microservices"],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "ana-migration-delivery",
+    "title": "Migration verification tool delivered for ANA",
+    "description": "Designed and delivered the Mig-Analyzer tool supporting verification of ANA's migration to the AMADEUS passenger service system.",
+    "type": "delivery",
+    "employmentId": "tcs",
+    "projectId": "ana-migration-analyzer",
+    "expertiseIds": ["solution-architecture", "digital-transformation"],
+    "skillIds": ["solution-design", "global-delivery"],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "team-scale",
+    "title": "Built and scaled multicultural engineering teams",
+    "description": "The RAI/TPM resume cites building and scaling 15+ member multicultural engineering teams across four countries, with OKRs, delivery health dashboards, hiring rubrics and structured mentoring. Scope and employer attribution are to be confirmed.",
+    "type": "leadership",
+    "employmentId": null,
+    "projectId": null,
+    "expertiseIds": ["technology-leadership"],
+    "skillIds": ["team-leadership", "global-delivery"],
+    "sources": ["rai-resume"]
+  },
+  {
+    "id": "standard-jobs-appreciation",
+    "title": "Standard Jobs Appreciation Certification",
+    "description": "Received an appreciation certification at John Deere for the Standard Jobs product.",
+    "type": "recognition",
+    "employmentId": "john-deere",
+    "projectId": "standard-jobs",
+    "expertiseIds": ["digital-transformation"],
+    "skillIds": [],
+    "sources": ["solution-cv"]
+  },
+  {
+    "id": "star-of-month",
+    "title": "Star of the Month and Sprint Swimmer recognition",
+    "description": "Nominated for and recognised with Star of the Month and Sprint Swimmer at John Deere.",
+    "type": "recognition",
+    "employmentId": "john-deere",
+    "projectId": null,
+    "expertiseIds": ["technology-leadership"],
+    "skillIds": [],
+    "sources": ["rai-resume", "tech-cv"]
+  },
+  {
+    "id": "tcs-learning-champion",
+    "title": "Initial Learning Program Champion at TCS",
+    "description": "Named Initial Learning Program Champion at Tata Consultancy Services.",
+    "type": "recognition",
+    "employmentId": "tcs",
+    "projectId": null,
+    "expertiseIds": ["technology-leadership"],
+    "skillIds": [],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "paper-first-prize",
+    "title": "First prize, national-level technical paper presentation",
+    "description": "Won first prize in a national-level technical paper presentation competition during engineering studies.",
+    "type": "recognition",
+    "employmentId": null,
+    "projectId": null,
+    "expertiseIds": [],
+    "skillIds": [],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "mpf-ngo-director",
+    "title": "Director, MPF NGO Community (Pune)",
+    "description": "Serves as a director in the MPF NGO community at Pune level.",
+    "type": "community",
+    "employmentId": null,
+    "projectId": null,
+    "expertiseIds": [],
+    "skillIds": ["team-leadership"],
+    "sources": ["rai-resume", "tech-cv"]
+  }
+]

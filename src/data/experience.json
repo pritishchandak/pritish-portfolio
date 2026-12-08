@@ -1,0 +1,270 @@
+[
+  {
+    "id": "john-deere",
+    "companyId": "john-deere",
+    "countryIds": ["in"],
+    "roles": [
+      {
+        "id": "jd-dgm",
+        "title": "Deputy General Manager",
+        "focus": "Technical Product Manager, Responsible AI & Solution Architecture (JDF / GITI)",
+        "skillIds": [
+          "product-strategy", "roadmap-management", "product-requirements", "product-discovery", "stakeholder-management",
+          "responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "ai-observability", "model-lifecycle",
+          "enterprise-architecture-governance", "reference-architecture", "solution-design", "api-architecture", "event-driven",
+          "cloud-architecture", "cloud-landing-zones", "data-engineering", "platform-engineering", "developer-experience",
+          "executive-communication", "team-leadership", "technology-strategy", "digital-transformation", "cost-awareness"
+        ]
+      }
+    ],
+    "location": "India",
+    "startDate": "2022-01",
+    "endDate": null,
+    "industryIds": ["bfs", "manufacturing"],
+    "summary": "Owns Responsible AI tooling product direction and AI governance solution architecture, and leads AI-first platform strategy for John Deere Financial and related technology teams.",
+    "responsibilities": [
+      {
+        "text": "Owned Responsible AI (RAI) tooling product direction, translating RAI expectations into adoption-ready roadmaps, scoped epics, acceptance criteria and dependency maps while balancing usability, scalability and governance defensibility.",
+        "expertiseIds": ["product-management", "artificial-intelligence"]
+      },
+      {
+        "text": "Established POC-to-production evaluation frameworks and post-deployment model lifecycle standards covering monitoring, drift detection and retraining triggers.",
+        "expertiseIds": ["artificial-intelligence", "product-management"]
+      },
+      {
+        "text": "Authored PRDs and technical specifications and acted as a trusted advisor to engineering, legal, compliance and governance stakeholders on RAI trade-offs such as risk, explainability and operational burden.",
+        "expertiseIds": ["product-management", "technology-leadership"]
+      },
+      {
+        "text": "Led AI and platform product strategy through Agentic AI, LLMs, RAG and intelligent automation: defined AI-first roadmaps and drove AI product discovery, adoption and enterprise enablement.",
+        "expertiseIds": ["product-management", "artificial-intelligence", "digital-transformation"]
+      },
+      {
+        "text": "Defined end-to-end AI governance architectures (data, models/LLMs, orchestration, APIs, monitoring) with accountability, human oversight and operational readiness by design, spanning cloud, on-premises, hybrid and sovereign infrastructure.",
+        "expertiseIds": ["artificial-intelligence", "solution-architecture", "enterprise-architecture"]
+      },
+      {
+        "text": "Defined and promoted reusable reference architectures and delivery playbooks, including cloud governance patterns such as landing zones and resource access policies.",
+        "expertiseIds": ["enterprise-architecture", "cloud-architecture", "platform-engineering"]
+      },
+      {
+        "text": "Established architecture review boards (ARBs) and technical decision reviews (TDRs), enforced security and quality gates, and delivered executive briefings on RAI compliance posture and investment prioritisation.",
+        "expertiseIds": ["enterprise-architecture", "technology-leadership", "engineering-excellence"]
+      },
+      {
+        "text": "Architected APIs, event-driven services, cloud-native components and real-time/batch data integrations across enterprise systems.",
+        "expertiseIds": ["api-integration", "solution-architecture"]
+      },
+      {
+        "text": "Built self-service capabilities, reusable patterns, CI/CD and observability to reduce developer cognitive load and accelerate delivery on AI-enabled platforms.",
+        "expertiseIds": ["platform-engineering", "engineering-excellence"]
+      },
+      {
+        "text": "Advocated modern multi-cloud (Azure, AWS) architectures using Python/FastAPI, React, Databricks, Spark and graph databases (Neo4j or Neptune), and led organisational change through adoption of strategic technologies and tooling.",
+        "expertiseIds": ["cloud-architecture", "digital-transformation", "technology-leadership", "solution-architecture"]
+      },
+      {
+        "text": "Collaborated with product managers, UX, architects and teams across regions, mentored and coached engineers, and provided input on the financial implications of technology decisions and operating budgets.",
+        "expertiseIds": ["technology-leadership"]
+      }
+    ],
+    "technologyIds": ["azure", "aws", "azure-ml", "azure-openai", "aws-bedrock", "databricks", "spark", "python", "fastapi", "react", "neo4j", "neptune", "power-platform"],
+    "businessImpact": [],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "bosch",
+    "companyId": "bosch",
+    "countryIds": ["sg"],
+    "roles": [
+      {
+        "id": "bosch-ssa",
+        "title": "Software Solution Architect (Level VIII)",
+        "focus": "IoT, Cloud & Data Engineering",
+        "skillIds": [
+          "solution-design", "cloud-architecture", "cloud-landing-zones", "iot-architecture", "data-engineering", "security-architecture",
+          "microservices", "event-driven", "devsecops", "engineering-practices", "team-leadership", "ml-platforms",
+          "product-health", "stakeholder-management", "integration", "api-architecture"
+        ]
+      }
+    ],
+    "location": "Singapore",
+    "startDate": "2019-09",
+    "endDate": "2021-12",
+    "industryIds": ["manufacturing", "aquaculture", "construction"],
+    "summary": "Solution architect in the Bosch IoT Cloud Software Innovation team, building cloud and IoT products for internal and external clients and leading an onsite-offshore team.",
+    "responsibilities": [
+      {
+        "text": "Defined the end-to-end architecture for AquaEasy IoT, a greenfield product: data flow from edge sensors to Azure with Kafka-driven pipelines and ML inference, delivered to production.",
+        "expertiseIds": ["solution-architecture", "artificial-intelligence", "cloud-architecture"]
+      },
+      {
+        "text": "Designed cloud landing zones (compute, network, storage, data), workload cost and budget models, support and governance models and resource access policies, and presented them to business teams.",
+        "expertiseIds": ["cloud-architecture", "enterprise-architecture"]
+      },
+      {
+        "text": "Selected and implemented security (OAuth 2.0 with Keycloak), microservices and data components and wrote base code for the development team.",
+        "expertiseIds": ["solution-architecture", "api-integration"]
+      },
+      {
+        "text": "Introduced Docker and Kubernetes orchestration of microservices, CI/CD quality gates, code reviews and coding best practices (TDD/BDD) across the team.",
+        "expertiseIds": ["platform-engineering", "engineering-excellence"]
+      },
+      {
+        "text": "Led an onsite-offshore team, owned operational excellence and quality of technology delivery, and maintained and monitored product health.",
+        "expertiseIds": ["technology-leadership", "product-management", "engineering-excellence"]
+      },
+      {
+        "text": "Partnered with the Bosch Cloud Marketplace and regional vendors to align solution architecture with commercial requirements, regional regulatory constraints and third-party integration patterns.",
+        "expertiseIds": ["api-integration", "technology-leadership"]
+      },
+      {
+        "text": "Contributed to Bosch Cloud Billing (marketplace subscription and usage billing, monitoring, onboarding of services to Bosch PCF cloud) and iSite IoT (smart construction site on Bosch IoT Suite).",
+        "expertiseIds": ["solution-architecture", "api-integration"]
+      }
+    ],
+    "technologyIds": ["azure", "kafka", "docker", "kubernetes", "oauth2", "keycloak", "pcf", "java", "spring", "angular", "bosch-iot-suite", "nodejs"],
+    "businessImpact": ["AquaEasy IoT was delivered from greenfield to production."],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "capgemini",
+    "companyId": "capgemini",
+    "countryIds": ["sg"],
+    "roles": [
+      {
+        "id": "capgemini-ssc",
+        "title": "Senior Software Consultant",
+        "focus": "Cloud Architecture & Digital Transformation",
+        "skillIds": [
+          "reference-architecture", "solution-design", "microservices", "api-architecture", "cloud-migration", "cloud-architecture",
+          "platform-engineering", "developer-experience", "devsecops", "digital-transformation", "team-leadership", "enterprise-architecture-governance"
+        ]
+      }
+    ],
+    "location": "Singapore",
+    "startDate": "2015-08",
+    "endDate": "2019-09",
+    "industryIds": ["bfs"],
+    "summary": "Designed and built reusable architecture, cloud-migration and platform foundations for banking and financial-services clients in Singapore.",
+    "responsibilities": [
+      {
+        "text": "DBS Bank: worked in the bank's architecture team on digitisation, cloud onboarding for greenfield projects and lift-and-shift cloud migration for brownfield projects.",
+        "expertiseIds": ["enterprise-architecture", "cloud-architecture", "digital-transformation"]
+      },
+      {
+        "text": "DBS Bank: designed and developed the SEED scaffolding project, including a common Angular UI component library, microservices, micro-sites and a generic CI/CD pipeline on Pivotal Cloud Foundry.",
+        "expertiseIds": ["platform-engineering", "solution-architecture", "engineering-excellence"]
+      },
+      {
+        "text": "DBS Bank: built reusable common functionality (for example a maker-checker flow) so other teams could deliver faster, and shared knowledge across cross-functional teams.",
+        "expertiseIds": ["platform-engineering"]
+      },
+      {
+        "text": "DBS Bank: delivered a regulatory reporting application for Singapore banks end to end, including microservices, CI/CD, front-end screens and a Spark-based processing engine.",
+        "expertiseIds": ["solution-architecture", "engineering-excellence"]
+      },
+      {
+        "text": "Credit Agricole Private Banking: architected scaffolding to migrate a legacy application to the cloud without disturbing business-as-usual; defined quality gates, domain-driven microservices, UI flow and APIs with stakeholders and technical teams.",
+        "expertiseIds": ["cloud-architecture", "digital-transformation", "api-integration", "solution-architecture"]
+      },
+      {
+        "text": "Vanguard Institutional: served as offshore project leader and technical lead developer for application enhancements and new services.",
+        "expertiseIds": ["technology-leadership"]
+      }
+    ],
+    "technologyIds": ["pcf", "angular", "java", "spring", "spark", "oracle", "javascript"],
+    "businessImpact": [
+      "The SEED scaffold was adopted organisation-wide at the client, accelerating delivery across multiple teams (not quantified).",
+      "The Credit Agricole cloud migration proceeded without disturbing business-as-usual."
+    ],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "tcs",
+    "companyId": "tcs",
+    "countryIds": ["in", "jp", "gb"],
+    "roles": [
+      {
+        "id": "tcs-ast",
+        "title": "AST",
+        "focus": "Lead Developer & Onsite Project Lead",
+        "skillIds": ["solution-design", "global-delivery", "stakeholder-management", "team-leadership", "data-engineering"]
+      }
+    ],
+    "location": "India, Japan and the United Kingdom",
+    "startDate": "2011-01",
+    "endDate": "2015-08",
+    "industryIds": ["aviation", "automotive", "bfs", "manufacturing"],
+    "summary": "Led development and onsite delivery for international aviation and automotive engagements, coordinating onsite and offshore teams.",
+    "responsibilities": [
+      {
+        "text": "All Nippon Airways (Japan): served as onsite project lead, designer, architect and lead developer of the Mig-Analyzer tool used to verify migration to the AMADEUS passenger service system, and set up the production Linux server from scratch.",
+        "expertiseIds": ["solution-architecture", "digital-transformation"]
+      },
+      {
+        "text": "Jaguar Land Rover (UK): onsite lead Java developer and onsite-offshore coordinator for the VISTA online vehicle ordering system, handling client and SME communication and offshore knowledge transfer.",
+        "expertiseIds": ["technology-leadership"]
+      }
+    ],
+    "technologyIds": ["java", "spring", "spring-batch", "mysql", "react"],
+    "businessImpact": ["Delivered the ANA migration verification tool and the JLR VISTA ordering platform (per the RAI/TPM resume)."],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "cognizant",
+    "companyId": "cognizant",
+    "countryIds": ["in"],
+    "roles": [
+      {
+        "id": "cognizant-pa",
+        "title": "Programmer Analyst",
+        "skillIds": []
+      }
+    ],
+    "location": "India",
+    "startDate": "2009-12",
+    "endDate": "2011-01",
+    "industryIds": ["bfs"],
+    "summary": "Developed software for the Credit Suisse online private banking platform.",
+    "responsibilities": [
+      {
+        "text": "Developed features for the Credit Suisse online private banking platform, an enterprise-grade and compliance-sensitive financial application.",
+        "expertiseIds": []
+      }
+    ],
+    "technologyIds": [],
+    "businessImpact": [],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  {
+    "id": "bizsol",
+    "companyId": "bizsol",
+    "countryIds": ["in"],
+    "roles": [
+      {
+        "id": "bizsol-sse",
+        "title": "Senior Software Engineer",
+        "skillIds": []
+      }
+    ],
+    "location": "India",
+    "startDate": "2007-10",
+    "endDate": "2009-11",
+    "industryIds": ["manufacturing"],
+    "summary": "Java product development and bid-solution configuration for Bosch and Siemens.",
+    "responsibilities": [
+      {
+        "text": "Led Java development of bid-solution configurations for Siemens Communication as Lead Java Developer.",
+        "expertiseIds": []
+      },
+      {
+        "text": "Contributed to product development, data migration and implementation for Bosch as Senior Java Developer.",
+        "expertiseIds": []
+      }
+    ],
+    "technologyIds": ["java"],
+    "businessImpact": [],
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  }
+]

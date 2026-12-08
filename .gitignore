@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+.env
+.env.*
+
+# Source CVs and private notes stay on your machine. Only the README is tracked.
+reference/*
+!reference/README.md
+
+# Anything private you keep next to the project (job descriptions, application notes)
+owner-private/

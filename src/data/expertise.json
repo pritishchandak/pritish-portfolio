@@ -1,0 +1,82 @@
+[
+  {
+    "id": "product-management",
+    "name": "Product Management",
+    "icon": "Compass",
+    "description": "Owning product direction for AI and platform capabilities: roadmaps, epics, PRDs, acceptance criteria, discovery and adoption.",
+    "skillIds": ["product-strategy", "roadmap-management", "product-requirements", "product-discovery", "stakeholder-management", "product-health"],
+    "technologyIds": ["azure-ml", "databricks"]
+  },
+  {
+    "id": "enterprise-architecture",
+    "name": "Enterprise Architecture",
+    "icon": "Landmark",
+    "description": "Architecture governance, reference architectures, cloud landing zones and technology decision practices.",
+    "skillIds": ["enterprise-architecture-governance", "reference-architecture", "cloud-landing-zones", "integration", "technology-strategy"],
+    "technologyIds": ["azure", "aws", "pcf"]
+  },
+  {
+    "id": "solution-architecture",
+    "name": "Solution Architecture",
+    "icon": "Boxes",
+    "description": "End-to-end architecture for AI/ML, cloud, IoT, data and enterprise applications.",
+    "skillIds": ["solution-design", "microservices", "event-driven", "distributed-systems", "security-architecture", "iot-architecture"],
+    "technologyIds": ["java", "spring", "angular", "react", "kafka", "keycloak", "oauth2", "docker", "kubernetes", "python", "fastapi"]
+  },
+  {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "icon": "Sparkles",
+    "description": "Responsible AI tooling and governance, GenAI/LLM, RAG and agentic capabilities, AI/ML platforms, evaluation and lifecycle practices.",
+    "skillIds": ["responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "ai-observability", "model-lifecycle", "ml-platforms"],
+    "technologyIds": ["azure-ml", "azure-openai", "aws-bedrock", "aws-sagemaker", "databricks", "langchain", "langgraph", "llama", "neo4j", "neptune"]
+  },
+  {
+    "id": "cloud-architecture",
+    "name": "Cloud Architecture",
+    "icon": "Cloud",
+    "description": "Cloud landing zones, multi-cloud patterns, cloud migration and data engineering on cloud platforms.",
+    "skillIds": ["cloud-architecture", "cloud-landing-zones", "cloud-migration", "data-engineering"],
+    "technologyIds": ["azure", "aws", "pcf", "databricks", "spark", "cosmos-db", "aurora"]
+  },
+  {
+    "id": "platform-engineering",
+    "name": "Platform Engineering",
+    "icon": "Layers",
+    "description": "Reusable platform practices, delivery scaffolds, self-service capabilities and engineering governance.",
+    "skillIds": ["platform-engineering", "developer-experience", "devsecops", "reference-architecture"],
+    "technologyIds": ["docker", "kubernetes", "github-actions", "jenkins", "pcf"]
+  },
+  {
+    "id": "api-integration",
+    "name": "API & Integration",
+    "icon": "Plug",
+    "description": "API definition and governance, event-driven services and secure integration across microservices and enterprise systems.",
+    "skillIds": ["api-architecture", "integration", "event-driven", "security-architecture"],
+    "technologyIds": ["kafka", "oauth2", "keycloak", "okta", "graphql"]
+  },
+  {
+    "id": "digital-transformation",
+    "name": "Digital Transformation",
+    "icon": "Rocket",
+    "description": "Legacy modernization, cloud migration and organisational adoption of strategic technologies and practices.",
+    "skillIds": ["digital-transformation", "cloud-migration", "technology-strategy"],
+    "technologyIds": ["azure", "aws", "pcf", "databricks"]
+  },
+  {
+    "id": "engineering-excellence",
+    "name": "Engineering Excellence",
+    "icon": "ShieldCheck",
+    "description": "Quality gates, TDD/BDD, CI/CD, code review and delivery health practices.",
+    "skillIds": ["engineering-practices", "devsecops"],
+    "technologyIds": ["github-actions", "jenkins", "docker", "kubernetes"]
+  },
+  {
+    "id": "technology-leadership",
+    "name": "Technology Leadership",
+    "icon": "Network",
+    "description": "Executive communication, cross-functional alignment, governance and engineering team development across global teams.",
+    "skillIds": ["technology-strategy", "executive-communication", "team-leadership", "global-delivery", "cost-awareness", "stakeholder-management"],
+    "technologyIds": []
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "product-leadership",
+    "personaId": "product",
+    "title": "Product Leadership",
+    "description": "Technical product management with Responsible AI tooling ownership, roadmaps, PRDs and stakeholder alignment.",
+    "file": "PritishChandak_ResponsibleAI_ProductLeader_SolutionArchitect.pdf"
+  },
+  {
+    "id": "solution-architecture",
+    "personaId": "solution",
+    "title": "Solution Architecture",
+    "description": "End-to-end solution and enterprise architecture across AI, cloud, data, IoT and enterprise applications.",
+    "file": "PritishChandak_SolutionArchitecture.pdf"
+  },
+  {
+    "id": "ai-leadership",
+    "personaId": "ai",
+    "title": "AI Leadership",
+    "description": "Responsible AI, AI governance, LLM/RAG and agentic AI platforms, and model lifecycle standards.",
+    "file": "PritishChandak_ResponsibleAI_ProductLeader_SolutionArchitect.pdf"
+  },
+  {
+    "id": "digital-transformation",
+    "personaId": "digital",
+    "title": "Digital Transformation",
+    "description": "Technology strategy, cloud migration, architecture governance, executive communication and global team leadership.",
+    "file": "PritishChandak_DigitalTransformation.pdf"
+  },
+  {
+    "id": "platform-engineering",
+    "personaId": "platform",
+    "title": "Platform Engineering",
+    "description": "Reusable platforms, cloud landing zones, CI/CD scaffolds and developer enablement.",
+    "file": "PritishChandak_PlatformEngineering.pdf"
+  },
+  {
+    "id": "complete-profile",
+    "personaId": null,
+    "title": "Complete Professional Profile",
+    "description": "The full career history, expertise, projects, education and certifications from the master profile.",
+    "file": "PritishChandak_CompleteProfile.pdf"
+  }
+]

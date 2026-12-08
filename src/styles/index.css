@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-bg: 7 24 39;
+  --c-alt: 11 33 51;
+  --c-surface: 14 38 57;
+  --c-surface2: 19 51 76;
+  --c-ink: 234 242 248;
+  --c-muted: 160 182 198;
+  --c-line: 255 255 255;
+  --c-accent: 169 216 250;
+  --c-onaccent: 7 24 39;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --c-bg: 247 249 251;
+  --c-alt: 238 243 247;
+  --c-surface: 255 255 255;
+  --c-surface2: 241 245 249;
+  --c-ink: 16 37 54;
+  --c-muted: 77 98 114;
+  --c-line: 16 37 54;
+  --c-accent: 22 91 135;
+  --c-onaccent: 255 255 255;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    min-width: 320px;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-accent));
+    outline-offset: 2px;
+  }
+  .on-navy :focus-visible {
+    outline-color: #a9d8fa;
+  }
+  ::selection {
+    background: #a9d8fa;
+    color: #071827;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .eyebrow {
+    @apply font-mono text-[11px] font-medium uppercase tracking-[0.16em] text-accent;
+  }
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded px-4 text-sm font-semibold transition duration-200 hover:-translate-y-0.5;
+  }
+  .btn-primary {
+    @apply bg-sky text-navy hover:bg-white;
+  }
+  .btn-outline {
+    @apply border border-line/30 text-ink hover:border-accent hover:text-accent;
+  }
+  .btn-outline-navy {
+    @apply border border-white/30 text-white hover:border-sky hover:text-sky;
+  }
+  .btn-solid {
+    @apply bg-accent text-onaccent hover:opacity-90;
+  }
+  .card {
+    @apply rounded-lg border border-line/15 bg-surface;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border border-line/20 px-2.5 py-1 text-xs text-ink/90;
+  }
+  .chip-accent {
+    @apply border-accent/40 bg-accent/10 text-accent;
+  }
+  .field {
+    @apply min-h-[44px] w-full rounded border border-line/25 bg-surface px-3 text-sm text-ink placeholder:text-muted;
+  }
+  .label {
+    @apply mb-1.5 block font-mono text-[11px] uppercase tracking-wider text-muted;
+  }
+}

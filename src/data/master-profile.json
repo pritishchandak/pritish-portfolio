@@ -1,0 +1,132 @@
+{
+  "sources": [
+    {
+      "id": "rai-resume",
+      "file": "Pritish_Chandak_Resume_RAI_TPM.html / PritishChandak_Responsible AI Product Leader Solution Architect.pdf",
+      "description": "Responsible AI Product Leader & Solution Architect resume (latest)"
+    },
+    {
+      "id": "tech-cv",
+      "file": "PRITISH_CHANDAK_Resume_Technology_LeaderShip_DataEngineering_IoT_AWS_Azure_LeadArchitect.docx",
+      "description": "Technology Leadership, Data Engineering, IoT, AWS/Azure Lead Architect CV"
+    },
+    {
+      "id": "owner-provided",
+      "file": "Provided directly by Pritish Chandak (not in the CVs)",
+      "description": "Information supplied by the profile owner and approved for publication"
+    },
+    {
+      "id": "solution-cv",
+      "file": "PRITISH_CHANDAK_SolutionArchitect_CV_AI_Multi_Cloud_Data_Engineering.docx",
+      "description": "Solution Architect CV: AI, Multi-Cloud, Data Engineering"
+    }
+  ],
+  "person": {
+    "id": "pritish-chandak",
+    "name": "Pritish B. Chandak",
+    "displayName": "Pritish Chandak",
+    "headline": "Technology & Product Strategy Leader",
+    "tagline": "Enterprise Architecture | AI | Digital Transformation | Cloud | Platform Engineering",
+    "yearsOfExperience": "~20 years",
+    "location": "India (open to global opportunities)",
+    "email": "pritish.chandak@gmail.com",
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/pritish-chandak/",
+      "github": "https://github.com/pritishchandak"
+    },
+    "photo": "images/profile.jpg",
+    "summary": "Technology and product leader with approximately 20 years of experience across technical product management, solution and enterprise architecture, Responsible AI, cloud and data engineering, and digital transformation. Has delivered in banking and financial services, manufacturing, automotive and aviation contexts, with onsite and global-team experience in Singapore, Japan, the UK and India.",
+    "valueProposition": "Turns AI and data strategy into governance-ready, production-deployed solutions, bridging Responsible AI policy, solution architecture and delivery leadership, with deep multi-cloud experience across Azure, AWS and Databricks.",
+    "sources": ["rai-resume", "tech-cv", "solution-cv"]
+  },
+  "industries": [
+    { "id": "bfs", "name": "Banking & Financial Services" },
+    { "id": "manufacturing", "name": "Manufacturing" },
+    { "id": "automotive", "name": "Automotive" },
+    { "id": "aviation", "name": "Aviation" },
+    { "id": "aquaculture", "name": "Aquaculture (fishing & farming)" },
+    { "id": "construction", "name": "Construction" }
+  ],
+  "countries": [
+    { "id": "in", "name": "India", "region": "Asia-Pacific", "highlights": ["Current base: John Deere, leading Responsible AI and platform work", "Earlier roles at Tata Consultancy Services, Cognizant and BizSol India"], "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "sg", "name": "Singapore", "region": "Asia-Pacific", "highlights": ["Bosch IoT Cloud Software Innovation: AquaEasy IoT and cloud platform services (2019–2021)", "Capgemini: DBS Bank and Credit Agricole Private Banking (2015–2019)"], "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "jp", "name": "Japan", "region": "Asia-Pacific", "highlights": ["All Nippon Airways: onsite project lead for the AMADEUS migration verification tool"], "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "gb", "name": "United Kingdom", "region": "Europe", "highlights": ["Jaguar Land Rover: onsite lead Java developer for the VISTA vehicle ordering system"], "sources": ["rai-resume", "tech-cv", "solution-cv"] }
+  ],
+  "companies": [
+    {
+      "id": "john-deere",
+      "name": "John Deere",
+      "unit": "John Deere Financial (JDF) / GITI",
+      "sources": ["rai-resume", "tech-cv", "solution-cv"]
+    },
+    {
+      "id": "bosch",
+      "name": "Bosch",
+      "unit": "IoT Cloud Software Innovation Team",
+      "sources": ["rai-resume", "tech-cv", "solution-cv"]
+    },
+    { "id": "capgemini", "name": "Capgemini", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "tcs", "name": "Tata Consultancy Services", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "cognizant", "name": "Cognizant", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "bizsol", "name": "BizSol India", "sources": ["rai-resume", "tech-cv", "solution-cv"] }
+  ],
+  "organizations": [
+    { "id": "john-deere-financial", "name": "John Deere Financial", "logo": "images/companies/john-deere.svg", "kind": "employer", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "dbs", "name": "DBS Bank", "logo": "images/companies/dbs.png", "wordmark": true, "kind": "client", "via": "Capgemini", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "credit-agricole", "name": "Credit Agricole", "logo": "images/companies/credit-agricole.png", "wordmark": true, "kind": "client", "via": "Capgemini", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "credit-suisse", "name": "Credit Suisse", "kind": "client", "via": "Cognizant", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "ubs", "name": "UBS", "logo": "images/companies/ubs.png", "wordmark": true, "kind": "client", "sources": ["owner-provided"] },
+    { "id": "vanguard", "name": "Vanguard", "logo": "images/companies/vanguard.png", "wordmark": true, "kind": "client", "via": "Capgemini", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "john-deere", "name": "John Deere", "logo": "images/companies/john-deere.svg", "kind": "employer", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "bosch", "name": "Bosch", "logo": "images/companies/bosch.svg", "kind": "employer", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "jlr", "name": "Jaguar Land Rover", "logo": "images/companies/jaguar-land-rover.png", "wordmark": true, "kind": "client", "via": "TCS", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "siemens", "name": "Siemens", "logo": "images/companies/siemens.svg", "wordmark": true, "kind": "client", "via": "BizSol India", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "ana", "name": "ANA", "logo": "images/companies/ana.svg", "wordmark": true, "kind": "client", "via": "TCS", "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "jal", "name": "JAL", "logo": "images/companies/jal.png", "wordmark": true, "kind": "client", "sources": ["owner-provided"] }
+  ],
+  "domains": [
+    { "id": "bfs", "name": "Banking & Financial Services", "shortName": "BFS", "industryId": "bfs", "organizationIds": ["john-deere-financial", "dbs", "credit-agricole", "credit-suisse", "ubs", "vanguard"] },
+    { "id": "manufacturing", "name": "Manufacturing", "shortName": "Manufacturing", "industryId": "manufacturing", "organizationIds": ["john-deere", "bosch", "jlr", "siemens"] },
+    { "id": "airline", "name": "Airline", "shortName": "Airline", "industryId": "aviation", "organizationIds": ["ana", "jal"] }
+  ],
+  "education": [
+    {
+      "id": "be-etc",
+      "credential": "Bachelor of Engineering — Electronics & Tele-Communication",
+      "institution": "N.D.M.V.P. College of Engineering, Pune University",
+      "year": 2007,
+      "grade": "First Class",
+      "sources": ["rai-resume", "tech-cv", "solution-cv"]
+    },
+    {
+      "id": "hsc",
+      "credential": "Higher Secondary Certificate (H.S.C.)",
+      "institution": "E.Y. Phadol College, Maharashtra State Board",
+      "year": 2003,
+      "grade": "First Class",
+      "sources": ["rai-resume", "tech-cv", "solution-cv"]
+    },
+    {
+      "id": "ssc",
+      "credential": "Secondary School Certificate (S.S.C.)",
+      "institution": "K.J. Meheta High School, Maharashtra State Board",
+      "year": 2001,
+      "grade": "First Class",
+      "sources": ["rai-resume", "tech-cv", "solution-cv"]
+    }
+  ],
+  "certifications": [
+    { "id": "aws-solution-architect", "name": "AWS Associate Solution Architect", "issuer": "Amazon Web Services", "logo": "images/certs/aws.svg", "type": "certification", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "azure-solution-architect", "name": "Azure Associate Solution Architect", "issuer": "Microsoft", "logo": "images/certs/azure.svg", "type": "certification", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "azure-data-fundamentals", "name": "Azure Data Fundamentals", "issuer": "Microsoft", "logo": "images/certs/azure.svg", "type": "certification", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "azure-data-engineer", "name": "Azure Data Engineer Associate", "issuer": "Microsoft", "logo": "images/certs/azure.svg", "type": "certification", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "pivotal-cloud-developer", "name": "Pivotal Certified Cloud Developer v1.11", "issuer": "Pivotal (Cloud Foundry)", "logo": "images/certs/cloud-foundry.svg", "type": "certification", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "scjp", "name": "SCJP — Sun Certified Java Programmer", "issuer": "Java (Sun Microsystems)", "logo": "images/certs/java.svg", "type": "certification", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "scala-workshop", "name": "Scala 2D Workshop", "issuer": "Scala", "logo": "images/certs/scala.svg", "type": "training", "year": null, "sources": ["rai-resume", "tech-cv"] },
+    { "id": "german", "name": "German Language — A1 and A2 levels", "issuer": "German language", "logo": "images/certs/germany.svg", "type": "language", "year": null, "sources": ["rai-resume", "tech-cv", "solution-cv"] },
+    { "id": "databricks-ingestion", "name": "Data Ingestion with Databricks", "type": "training", "year": null, "sources": ["solution-cv"] },
+    { "id": "ml-data-prep", "name": "Data Preparation for Machine Learning", "type": "training", "year": null, "sources": ["solution-cv"] },
+    { "id": "ml-model-dev", "name": "Machine Learning Model Development", "type": "training", "year": null, "sources": ["solution-cv"] }
+  ]
+}
