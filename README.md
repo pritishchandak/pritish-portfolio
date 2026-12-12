@@ -13,7 +13,7 @@ A static React + TypeScript + Vite + Tailwind portfolio driven by a single maste
 | Project case studies and achievements | `src/components/projects/` |
 | Career perspectives and recruiter explorer ("Find my relevant experience") | `src/pages/CareerPerspectives.tsx`, `src/components/recruiter/` |
 | Resume center (PDF downloads, "Coming soon" states, print-ready versions) | `src/pages/ResumeCenter.tsx`, `src/components/resumes/` |
-| Five persona routes for SEO | `/product-leadership/`, `/solution-architecture/`, `/ai-leadership/`, `/digital-transformation/`, `/platform-engineering/` |
+| Four persona routes for SEO | `/product-leadership/`, `/solution-architecture/`, `/digital-transformation/`, `/platform-engineering/` |
 | Light and dark themes | `src/hooks/useTheme.tsx`, `src/styles/index.css` |
 | **Private** job-description tailoring (local only) | `tools/owner/` |
 
@@ -60,7 +60,7 @@ Resume ─ REPRESENTS_PERSONA ─▶ CareerPersona
 | `skills.json` | Skills and technologies (with aliases used for matching) |
 | `projects.json` | Case studies (challenge, role, solution, impact, lessons) |
 | `achievements.json` | Delivery, governance, leadership, recognition and community achievements |
-| `career-personas.json` | The five perspectives (Product, Solution Architecture, AI Leadership, Digital Transformation, Platform Engineering): headline, summary, target roles, prioritised skills, featured projects |
+| `career-personas.json` | The four perspectives (AI Technology Product & Strategy, Solution Architecture, Digital Transformation, Platform Engineering): headline, summary, target roles, prioritised skills, featured projects |
 | `expertise.json` | The ten expertise categories |
 | `resumes.json` | The six resume flavours and their PDF file names |
 
@@ -89,7 +89,6 @@ Place approved PDFs in `public/resumes/` using the file names in `src/data/resum
 | --- | --- |
 | Product Leadership | `PritishChandak_ResponsibleAI_ProductLeader_SolutionArchitect.pdf` (present) |
 | Solution Architecture (includes enterprise architecture) | `PritishChandak_SolutionArchitecture.pdf` |
-| AI Leadership | `PritishChandak_ResponsibleAI_ProductLeader_SolutionArchitect.pdf` (present) |
 | Platform Engineering | `PritishChandak_PlatformEngineering.pdf` |
 | Digital Transformation | `PritishChandak_DigitalTransformation.pdf` |
 | Complete Professional Profile | `PritishChandak_CompleteProfile.pdf` |
@@ -118,7 +117,7 @@ GitHub Pages is public, so this tool is deliberately **not** part of the website
    ```
 3. **Enable Pages:** repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. **Run the workflow:** pushing to `main` triggers `.github/workflows/deploy.yml`, or run it manually from the **Actions** tab. It installs dependencies, validates the data, type-checks, builds and deploys `dist/`.
-5. **Verify:** open the URL printed by the deploy job. Check the home page, a persona route such as `/ai-leadership/` (also refresh it), a resume download and `/sitemap.xml`.
+5. **Verify:** open the URL printed by the deploy job. Check the home page, a persona route such as `/product-leadership/` (also refresh it), a resume download and `/sitemap.xml`.
 
 ### Base path: `username.github.io` vs `username.github.io/repository-name/`
 
@@ -134,7 +133,7 @@ For a local production build of a project site: `$env:VITE_BASE="/repository-nam
 
 ### Routing on GitHub Pages
 
-The build prerenders a real `index.html` for every route (`/about/`, `/career/`, `/ai-leadership/`, …) with its own title, description, Open Graph tags, canonical URL and JSON-LD, so direct links and refreshes work and crawlers see unique content. A `404.html` fallback serves the app for any other path. `sitemap.xml` and `robots.txt` are generated from the same route list when `VITE_SITE_URL` is set.
+The build prerenders a real `index.html` for every route (`/about/`, `/career/`, `/product-leadership/`, …) with its own title, description, Open Graph tags, canonical URL and JSON-LD, so direct links and refreshes work and crawlers see unique content. A `404.html` fallback serves the app for any other path. `sitemap.xml` and `robots.txt` are generated from the same route list when `VITE_SITE_URL` is set.
 
 ### Custom domain
 

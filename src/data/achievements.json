@@ -2,7 +2,7 @@
   {
     "id": "rai-lifecycle-frameworks",
     "title": "POC-to-production evaluation and lifecycle standards",
-    "description": "Established POC-to-production evaluation frameworks and post-deployment model lifecycle standards (monitoring, drift detection, retraining triggers).",
+    "description": "Established POC-to-production evaluation frameworks for AI accuracy, cost, quality and business value, with model/RAG fine-tuning standards and post-deployment LLM observability, monitoring, drift detection and retraining triggers.",
     "type": "delivery",
     "employmentId": "john-deere",
     "projectId": "rai-tooling",
@@ -13,7 +13,7 @@
   {
     "id": "governance-forums",
     "title": "Architecture and RAI governance forums",
-    "description": "Established ARBs, TDRs and executive-level briefings on RAI compliance posture and investment prioritisation.",
+    "description": "Established ARBs, TDRs and executive-level briefings covering RAI compliance posture, AI accuracy/cost trade-offs, technology risk and investment prioritisation.",
     "type": "governance",
     "employmentId": "john-deere",
     "projectId": "rai-governance-architecture",
@@ -24,7 +24,7 @@
   {
     "id": "reference-architectures-promoted",
     "title": "Reusable reference architectures and delivery playbooks",
-    "description": "Defined and promoted reusable reference architectures and delivery playbooks, including cloud governance patterns for approval-ready, traceable AI deployments.",
+    "description": "Defined and promoted reusable reference architectures and delivery playbooks with AI guardrails, explainability, reproducibility, traceability, AI observability, data residency and sovereign controls for approval-ready AI deployments.",
     "type": "delivery",
     "employmentId": "john-deere",
     "projectId": "rai-governance-architecture",

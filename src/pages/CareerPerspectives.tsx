@@ -28,11 +28,11 @@ export default function CareerPerspectives({ personaSlug }: { personaSlug?: stri
     <>
       <PageHeader
         eyebrow={routePersona ? "Career perspective" : "Career perspectives"}
-        title={routePersona ? routePersona.label : "One master profile. Five professional perspectives."}
+        title={routePersona ? routePersona.label : "One master profile. Business-and-technology leadership perspectives."}
         lead={
           routePersona
             ? routePersona.headline
-            : "Choose a perspective to see the same verified career history through a different lens. Job titles, dates and achievements never change."
+            : "Choose a perspective to see the same verified career history through a different lens: customer-and-product outcomes in AI Product leadership, and deep technical architecture in Solution Architecture."
         }
       />
 

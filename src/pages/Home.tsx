@@ -6,7 +6,7 @@ import { Section } from "../components/layout/Section";
 import { usePersona } from "../hooks/usePersona";
 
 const explore = [
-  { to: "/career", title: "Career journey", text: "An interactive timeline from software engineer to technical product and architecture leadership.", icon: Briefcase },
+  { to: "/career", title: "Career journey", text: "An interactive timeline from software engineer to AI technology product, strategy and architecture leadership.", icon: Briefcase },
   { to: "/expertise", title: "Expertise explorer", text: "Ten expertise areas linked to verified roles, projects and technologies.", icon: Boxes },
   { to: "/projects", title: "Projects & achievements", text: "Case studies with challenge, role, solution approach and documented impact.", icon: FolderKanban },
   { to: "/resumes", title: "Resume center", text: "Role-specific resumes, all generated from one master career profile.", icon: FileText },

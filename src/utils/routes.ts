@@ -17,10 +17,10 @@ const staticRoutes: SiteRoute[] = [
     path: "/",
     title: `${SITE_NAME} | Technology & Product Strategy Leader`,
     description:
-      "Explore Pritish Chandak's experience in product leadership, solution architecture, Responsible AI, digital transformation, cloud and platform engineering.",
+      "Explore Pritish Chandak's experience in AI technology product leadership, LLM/RAG platforms, Responsible AI, solution architecture, digital transformation, cloud and platform engineering.",
     heading: "Pritish Chandak — Technology & Product Strategy Leader",
     body: [
-      "Approximately 20 years of experience across technical product management, enterprise and solution architecture, Responsible AI, cloud and data engineering, and digital transformation.",
+      "Approximately 20 years of experience across AI technology product strategy, customer experience, enterprise and solution architecture, LLM/RAG platforms, Responsible AI, cloud and data engineering, and digital transformation.",
     ],
   },
   {
@@ -54,16 +54,16 @@ const staticRoutes: SiteRoute[] = [
   {
     path: "/perspectives",
     title: `Career Perspectives | ${SITE_NAME}`,
-    description: "Explore Pritish Chandak's experience as a product leader, solution architect, AI leader, digital transformation leader or platform engineering leader.",
+    description: "Explore Pritish Chandak's experience as an AI technology product leader, solution architect, digital transformation leader or platform engineering leader.",
     heading: "Career perspectives",
-    body: ["One master career profile presented through five professional perspectives."],
+    body: ["One master career profile presented through four professional perspectives."],
   },
   {
     path: "/resumes",
     title: `Resume Center | ${SITE_NAME}`,
     description: "Download role-specific resumes or generate a print-ready profile from the master career data.",
     heading: "Resume center",
-    body: ["Resumes for product, solution architecture, AI, digital transformation and platform engineering roles."],
+    body: ["Resumes for AI technology product leadership, solution architecture, digital transformation and platform engineering roles."],
   },
   {
     path: "/contact",

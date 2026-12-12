@@ -32,7 +32,7 @@ export function ExpertiseExplorer() {
             id="expertise-search"
             type="search"
             className="field pl-9"
-            placeholder="e.g. Kafka, RAG, landing zones, roadmap"
+            placeholder="e.g. Kafka, RAG, LangChain, agentic AI, roadmap"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
           />

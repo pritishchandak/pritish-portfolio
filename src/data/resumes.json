@@ -2,8 +2,8 @@
   {
     "id": "product-leadership",
     "personaId": "product",
-    "title": "Product Leadership",
-    "description": "Technical product management with Responsible AI tooling ownership, roadmaps, PRDs and stakeholder alignment.",
+    "title": "AI Technology Product & Strategy Leader",
+    "description": "Customer-led AI product strategy with technical feasibility, LLM/RAG/agent production adoption, accuracy, cost and governance.",
     "file": "PritishChandak_ResponsibleAI_ProductLeader_SolutionArchitect.pdf"
   },
   {
@@ -12,13 +12,6 @@
     "title": "Solution Architecture",
     "description": "End-to-end solution and enterprise architecture across AI, cloud, data, IoT and enterprise applications.",
     "file": "PritishChandak_SolutionArchitecture.pdf"
-  },
-  {
-    "id": "ai-leadership",
-    "personaId": "ai",
-    "title": "AI Leadership",
-    "description": "Responsible AI, AI governance, LLM/RAG and agentic AI platforms, and model lifecycle standards.",
-    "file": "PritishChandak_ResponsibleAI_ProductLeader_SolutionArchitect.pdf"
   },
   {
     "id": "digital-transformation",

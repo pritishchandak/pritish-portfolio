@@ -1,4 +1,4 @@
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/layout/Layout";
 import { PersonaProvider } from "./hooks/usePersona";
 import { PrintProvider } from "./hooks/usePrint";
@@ -33,6 +33,7 @@ export default function App() {
                 {personas.map((persona) => (
                   <Route key={persona.id} path={persona.slug} element={<CareerPerspectives personaSlug={persona.slug} />} />
                 ))}
+                <Route path="ai-leadership" element={<Navigate to="/product-leadership" replace />} />
                 <Route path="resumes" element={<ResumeCenter />} />
                 <Route path="contact" element={<Contact />} />
                 <Route path="*" element={<NotFound />} />

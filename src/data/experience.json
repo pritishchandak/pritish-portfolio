@@ -10,7 +10,9 @@
         "focus": "Technical Product Manager, Responsible AI & Solution Architecture (JDF / GITI)",
         "skillIds": [
           "product-strategy", "roadmap-management", "product-requirements", "product-discovery", "stakeholder-management",
-          "responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "ai-observability", "model-lifecycle",
+          "responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "model-fine-tuning", "agent-orchestration",
+          "ai-observability", "ai-evaluation", "ai-risk", "data-sovereignty", "ai-accuracy-cost-governance", "customer-experience",
+          "ai-adoption", "business-model-transformation", "model-lifecycle",
           "enterprise-architecture-governance", "reference-architecture", "solution-design", "api-architecture", "event-driven",
           "cloud-architecture", "cloud-landing-zones", "data-engineering", "platform-engineering", "developer-experience",
           "executive-communication", "team-leadership", "technology-strategy", "digital-transformation", "cost-awareness"
@@ -21,14 +23,14 @@
     "startDate": "2022-01",
     "endDate": null,
     "industryIds": ["bfs", "manufacturing"],
-    "summary": "Owns Responsible AI tooling product direction and AI governance solution architecture, and leads AI-first platform strategy for John Deere Financial and related technology teams.",
+    "summary": "Owns AI Technology Product and Strategy for Responsible AI tooling, LLM/RAG/agent platforms and enterprise adoption, combining customer experience, technology feasibility, POC-to-production execution, governance and business outcome direction.",
     "responsibilities": [
       {
-        "text": "Owned Responsible AI (RAI) tooling product direction, translating RAI expectations into adoption-ready roadmaps, scoped epics, acceptance criteria and dependency maps while balancing usability, scalability and governance defensibility.",
+        "text": "Owns Responsible AI tooling product direction, translating customer and stakeholder intent into adoption-ready AI roadmaps, PRDs, scoped epics, acceptance criteria and dependency maps while balancing customer experience, technical feasibility, accuracy, cost, scalability and governance defensibility.",
         "expertiseIds": ["product-management", "artificial-intelligence"]
       },
       {
-        "text": "Established POC-to-production evaluation frameworks and post-deployment model lifecycle standards covering monitoring, drift detection and retraining triggers.",
+        "text": "Established POC-to-production evaluation frameworks covering AI accuracy, quality, latency, cost and business value, plus model and RAG fine-tuning, caching, post-deployment monitoring, drift detection and retraining triggers.",
         "expertiseIds": ["artificial-intelligence", "product-management"]
       },
       {
@@ -36,11 +38,11 @@
         "expertiseIds": ["product-management", "technology-leadership"]
       },
       {
-        "text": "Led AI and platform product strategy through Agentic AI, LLMs, RAG and intelligent automation: defined AI-first roadmaps and drove AI product discovery, adoption and enterprise enablement.",
+        "text": "Leads AI Technology Product strategy across LLMs, RAG, model fine-tuning, Agent architecture, caching, LangChain and agentic workflow orchestration; defines AI-first roadmaps and increases people productivity and adoption across personas.",
         "expertiseIds": ["product-management", "artificial-intelligence", "digital-transformation"]
       },
       {
-        "text": "Defined end-to-end AI governance architectures (data, models/LLMs, orchestration, APIs, monitoring) with accountability, human oversight and operational readiness by design, spanning cloud, on-premises, hybrid and sovereign infrastructure.",
+        "text": "Defines end-to-end AI governance architectures across data residency and sovereignty, data at rest and in motion, models/LLMs, orchestration, APIs and monitoring, embedding AI guardrails, AI explainability, reproducibility, traceability, observability, human oversight and safety, security and privacy controls at every AI layer.",
         "expertiseIds": ["artificial-intelligence", "solution-architecture", "enterprise-architecture"]
       },
       {
@@ -48,7 +50,7 @@
         "expertiseIds": ["enterprise-architecture", "cloud-architecture", "platform-engineering"]
       },
       {
-        "text": "Established architecture review boards (ARBs) and technical decision reviews (TDRs), enforced security and quality gates, and delivered executive briefings on RAI compliance posture and investment prioritisation.",
+        "text": "Established architecture review boards (ARBs) and technical decision reviews (TDRs), enforced security and quality gates, and delivered executive briefings on RAI compliance posture, AI accuracy/cost trade-offs, technology risk and investment prioritisation.",
         "expertiseIds": ["enterprise-architecture", "technology-leadership", "engineering-excellence"]
       },
       {
@@ -64,11 +66,11 @@
         "expertiseIds": ["cloud-architecture", "digital-transformation", "technology-leadership", "solution-architecture"]
       },
       {
-        "text": "Collaborated with product managers, UX, architects and teams across regions, mentored and coached engineers, and provided input on the financial implications of technology decisions and operating budgets.",
+        "text": "Collaborates with product managers, UX, architects and teams across regions to redefine AI-first processes and pursue business model transformation, mentoring engineers and connecting technology decisions to operating cost, governance and measurable outcomes.",
         "expertiseIds": ["technology-leadership"]
       }
     ],
-    "technologyIds": ["azure", "aws", "azure-ml", "azure-openai", "aws-bedrock", "databricks", "spark", "python", "fastapi", "react", "neo4j", "neptune", "power-platform"],
+    "technologyIds": ["azure", "aws", "azure-ml", "azure-openai", "aws-bedrock", "databricks", "spark", "python", "fastapi", "react", "neo4j", "neptune", "power-platform", "langchain", "langgraph", "redis"],
     "businessImpact": [],
     "sources": ["rai-resume", "tech-cv", "solution-cv"]
   },

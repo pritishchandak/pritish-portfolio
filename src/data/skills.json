@@ -6,6 +6,10 @@
     { "id": "product-discovery", "name": "AI product discovery & adoption", "category": "product", "aliases": ["product discovery", "product-market fit", "market segmentation", "north-star", "go-to-market"] },
     { "id": "stakeholder-management", "name": "Stakeholder management", "category": "product", "aliases": ["stakeholder", "stakeholders", "stakeholder alignment", "cross-functional"] },
     { "id": "product-health", "name": "Product health & success metrics", "category": "product", "aliases": ["product metrics", "success metrics", "kpi", "okr", "delivery metrics"] },
+    { "id": "customer-experience", "name": "AI customer experience & requirement definition", "category": "product", "aliases": ["customer experience", "cx", "user experience", "customer needs", "human-centered ai"] },
+    { "id": "ai-accuracy-cost-governance", "name": "AI accuracy, cost & governance", "category": "product", "aliases": ["ai cost", "model cost", "accuracy", "cost governance", "ai economics", "unit economics"] },
+    { "id": "ai-adoption", "name": "AI adoption & people productivity", "category": "product", "aliases": ["ai adoption", "enterprise adoption", "people productivity", "persona enablement", "change adoption"] },
+    { "id": "business-model-transformation", "name": "AI-led business model transformation", "category": "leadership", "aliases": ["business model transformation", "ai-first process", "process redesign", "transformation"] },
 
     { "id": "enterprise-architecture-governance", "name": "Architecture governance (ARB / TDR)", "category": "architecture", "aliases": ["architecture governance", "architecture review", "arb", "tdr", "enterprise architecture", "technology governance"] },
     { "id": "reference-architecture", "name": "Reference architectures & playbooks", "category": "architecture", "aliases": ["reference architecture", "playbook", "architecture patterns", "blueprint"] },
@@ -19,10 +23,15 @@
 
     { "id": "responsible-ai", "name": "Responsible AI", "category": "ai", "aliases": ["rai", "responsible ai", "ethical ai", "trustworthy ai", "ai ethics"] },
     { "id": "ai-governance", "name": "AI governance", "category": "ai", "aliases": ["model governance", "ai policy", "ai compliance", "ai risk", "explainability"] },
+    { "id": "ai-risk", "name": "AI safety, security & privacy risk", "category": "ai", "aliases": ["ai safety", "ai security", "ai privacy", "threat modelling", "model risk"] },
+    { "id": "data-sovereignty", "name": "Data residency, sovereignty & data protection", "category": "ai", "aliases": ["data residency", "data sovereignty", "data at rest", "data in motion", "sovereign ai"] },
     { "id": "genai-llm", "name": "Generative AI & LLMs", "category": "ai", "aliases": ["genai", "generative ai", "llm", "llms", "large language model", "large language models"] },
     { "id": "agentic-ai", "name": "Agentic AI", "category": "ai", "aliases": ["ai agents", "agents", "multi-agent", "agentic"] },
     { "id": "rag", "name": "Retrieval-augmented generation (RAG)", "category": "ai", "aliases": ["retrieval augmented", "retrieval-augmented", "vector database", "vector db", "embeddings"] },
     { "id": "ai-observability", "name": "AI observability & evaluation", "category": "ai", "aliases": ["llm monitoring", "ai monitoring", "evaluation", "guardrails", "observability"] },
+    { "id": "model-fine-tuning", "name": "Model and RAG fine-tuning", "category": "ai", "aliases": ["model fine-tuning", "rag fine-tuning", "fine tuning", "parameter tuning", "retrieval tuning"] },
+    { "id": "agent-orchestration", "name": "Agent architecture & workflow orchestration", "category": "ai", "aliases": ["agent architecture", "agentic workflow", "workflow orchestration", "langchain", "langgraph", "multi-agent"] },
+    { "id": "ai-evaluation", "name": "AI evaluation framework & LLM observability", "category": "ai", "aliases": ["evaluation framework", "llm observability", "model evaluation", "quality framework"] },
     { "id": "model-lifecycle", "name": "Model lifecycle management", "category": "ai", "aliases": ["mlops", "model monitoring", "drift detection", "model deployment", "model evaluation"] },
     { "id": "ml-platforms", "name": "AI/ML platforms & pipelines", "category": "ai", "aliases": ["machine learning", "ml", "ml pipelines", "ml platform", "feature engineering"] },
 
@@ -83,7 +92,7 @@
     { "id": "aurora", "name": "Aurora DB", "category": "database", "aliases": ["amazon aurora"] },
     { "id": "oracle", "name": "Oracle", "category": "database", "aliases": ["oracle db"] },
     { "id": "mysql", "name": "MySQL", "category": "database", "aliases": [] },
-    { "id": "redis", "name": "Redis", "category": "database", "aliases": [] },
+    { "id": "redis", "name": "Redis", "category": "database", "aliases": ["caching", "cache"] },
     { "id": "sql", "name": "SQL", "category": "database", "aliases": [] },
     { "id": "power-platform", "name": "Power Platform", "category": "tool", "aliases": ["power apps", "power automate"] },
     { "id": "bosch-iot-suite", "name": "Bosch IoT Suite", "category": "iot", "aliases": [] }

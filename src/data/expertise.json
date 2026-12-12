@@ -3,8 +3,8 @@
     "id": "product-management",
     "name": "Product Management",
     "icon": "Compass",
-    "description": "Owning product direction for AI and platform capabilities: roadmaps, epics, PRDs, acceptance criteria, discovery and adoption.",
-    "skillIds": ["product-strategy", "roadmap-management", "product-requirements", "product-discovery", "stakeholder-management", "product-health"],
+    "description": "Owning customer-led AI product direction: strategy, business intent, value proposition, roadmaps, epics, PRDs, acceptance criteria, feasibility, adoption and outcome measurement.",
+    "skillIds": ["product-strategy", "roadmap-management", "product-requirements", "product-discovery", "customer-experience", "ai-accuracy-cost-governance", "ai-adoption", "business-model-transformation", "stakeholder-management", "product-health"],
     "technologyIds": ["azure-ml", "databricks"]
   },
   {
@@ -27,9 +27,9 @@
     "id": "artificial-intelligence",
     "name": "Artificial Intelligence",
     "icon": "Sparkles",
-    "description": "Responsible AI tooling and governance, GenAI/LLM, RAG and agentic capabilities, AI/ML platforms, evaluation and lifecycle practices.",
-    "skillIds": ["responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "ai-observability", "model-lifecycle", "ml-platforms"],
-    "technologyIds": ["azure-ml", "azure-openai", "aws-bedrock", "aws-sagemaker", "databricks", "langchain", "langgraph", "llama", "neo4j", "neptune"]
+    "description": "Responsible AI product and architecture leadership across GenAI/LLM, RAG, model fine-tuning, agents, caching, LangChain, workflow orchestration, evaluation, AI observability and production adoption.",
+    "skillIds": ["responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "model-fine-tuning", "agent-orchestration", "ai-observability", "ai-evaluation", "ai-risk", "data-sovereignty", "ai-accuracy-cost-governance", "model-lifecycle", "ml-platforms"],
+    "technologyIds": ["azure-ml", "azure-openai", "aws-bedrock", "aws-sagemaker", "databricks", "langchain", "langgraph", "llama", "neo4j", "neptune", "redis"]
   },
   {
     "id": "cloud-architecture",

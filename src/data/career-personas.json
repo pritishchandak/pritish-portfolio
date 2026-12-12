@@ -2,20 +2,20 @@
   {
     "id": "product",
     "slug": "product-leadership",
-    "label": "Product Leadership",
-    "shortLabel": "Product Leader",
+    "label": "AI Technology Product & Strategy Leader",
+    "shortLabel": "AI Technology Product Leader",
     "icon": "Compass",
-    "headline": "AI and technical product leadership: roadmaps, governance and adoption",
-    "summary": "Technical Product Manager who turns Responsible AI and platform expectations into adoption-ready roadmaps, epics, acceptance criteria and PRDs, aligning engineering, risk, compliance and business stakeholders. Experience spans AI tooling product ownership, AI product discovery and greenfield IoT product delivery.",
-    "targetRoles": ["Principal Product Manager", "Group Product Manager", "Director of Product Management", "Head of Product"],
-    "expertiseIds": ["product-management"],
-    "highlightSkillIds": ["product-strategy", "roadmap-management", "product-requirements", "product-discovery", "stakeholder-management", "product-health", "responsible-ai", "digital-transformation"],
+    "headline": "AI Technology Product strategy: customer intent, technical feasibility and measurable outcomes",
+    "summary": "AI Technology Product and Strategy Leader who combines customer experience insight with technology feasibility to define AI product intent, roadmap, business case and governance. Leads adoption from POC to production across LLM, RAG, model fine-tuning, caching, agent architecture and agentic workflow orchestration, while governing AI accuracy, cost, safety, security and privacy.",
+    "targetRoles": ["AI Product Leader", "Head of AI Products", "Director of AI Product Management", "AI Technology Product Leader", "Principal Product Manager"],
+    "expertiseIds": ["product-management", "artificial-intelligence"],
+    "highlightSkillIds": ["product-strategy", "roadmap-management", "product-requirements", "product-discovery", "ai-accuracy-cost-governance", "customer-experience", "ai-adoption", "genai-llm", "rag", "model-fine-tuning", "agent-orchestration", "ai-observability", "responsible-ai", "digital-transformation"],
     "featuredProjectIds": ["rai-tooling", "jdf-ai-platform", "standard-jobs", "aquaeasy"],
     "achievementIds": ["rai-lifecycle-frameworks", "aquaeasy-delivery", "aquaeasy-award", "standard-jobs-appreciation"],
     "resumeId": "product-leadership",
     "seo": {
-      "title": "Product Leadership — Technical Product Manager",
-      "description": "Pritish Chandak's product leadership experience: Responsible AI tooling ownership, AI-first roadmaps, PRDs, discovery and stakeholder alignment."
+      "title": "AI Technology Product & Strategy Leader",
+      "description": "Pritish Chandak's AI product leadership: customer experience, technology feasibility, LLM/RAG/agent platforms, POC-to-production adoption, governance and business outcomes."
     }
   },
   {
@@ -24,36 +24,17 @@
     "label": "Solution Architecture",
     "shortLabel": "Solution Architect",
     "icon": "Boxes",
-    "headline": "End-to-end solution and enterprise architecture across AI, cloud, data and IoT",
-    "summary": "Designs end-to-end solutions from edge sensors to cloud analytics and from data and models to APIs and monitoring, using microservices, event-driven pipelines (Kafka), secure access (OAuth 2.0, Keycloak) and containerised delivery on Azure, AWS and Pivotal Cloud Foundry. Also defines reusable reference architectures and cloud landing zones, and establishes architecture review and technical-decision governance.",
+    "headline": "Technology-first solution architecture for AI, cloud, data and IoT",
+    "summary": "Designs end-to-end AI and enterprise solutions from edge sensors through data and models to APIs, agents and monitoring. Architects RAG and agent workflows, model fine-tuning patterns, caching and LangChain/LangGraph orchestration, evaluation frameworks, AI guardrails and observability. Builds production-ready microservices and event-driven platforms on Azure, AWS and Pivotal Cloud Foundry, with data residency, sovereign AI, safety, security, privacy, explainability and traceability controls.",
     "targetRoles": ["Principal Solution Architect", "Senior Solution Architect", "Cloud Solution Architect", "Enterprise Architect", "Principal Architect"],
-    "expertiseIds": ["solution-architecture", "enterprise-architecture", "cloud-architecture", "api-integration"],
-    "highlightSkillIds": ["solution-design", "microservices", "api-architecture", "event-driven", "distributed-systems", "cloud-architecture", "security-architecture", "iot-architecture", "reference-architecture", "enterprise-architecture-governance", "cloud-landing-zones"],
+    "expertiseIds": ["solution-architecture", "enterprise-architecture", "cloud-architecture", "api-integration", "artificial-intelligence"],
+    "highlightSkillIds": ["solution-design", "microservices", "api-architecture", "event-driven", "distributed-systems", "cloud-architecture", "security-architecture", "iot-architecture", "reference-architecture", "enterprise-architecture-governance", "cloud-landing-zones", "genai-llm", "rag", "model-fine-tuning", "agent-orchestration", "ai-evaluation", "ai-observability", "ai-governance", "ai-risk", "data-sovereignty"],
     "featuredProjectIds": ["aquaeasy", "rai-governance-architecture", "credit-agricole-migration", "dbs-seed", "ana-migration-analyzer", "regulatory-reporting"],
     "achievementIds": ["aquaeasy-delivery", "aquaeasy-award", "governance-forums", "reference-architectures-promoted", "credit-agricole-bau", "ana-migration-delivery"],
     "resumeId": "solution-architecture",
     "seo": {
       "title": "Solution Architecture — AI, Cloud, Data and Enterprise Architecture",
-      "description": "Pritish Chandak's solution architecture experience: microservices, event-driven design, reference architectures, cloud-native delivery, IoT and AI/ML solutions on Azure and AWS."
-    }
-  },
-  {
-    "id": "ai",
-    "slug": "ai-leadership",
-    "label": "AI Leadership",
-    "shortLabel": "AI Leader",
-    "icon": "Sparkles",
-    "headline": "Responsible AI product and architecture leadership",
-    "summary": "Leads AI-first product strategy and governance-by-design, spanning Responsible AI tooling, LLM, RAG and agentic AI capabilities, evaluation and AI observability, and model lifecycle standards (monitoring, drift detection, retraining triggers) across Azure, AWS and Databricks.",
-    "targetRoles": ["AI Product Leader", "Director of AI Solutions", "Head of AI Innovation"],
-    "expertiseIds": ["artificial-intelligence"],
-    "highlightSkillIds": ["responsible-ai", "ai-governance", "genai-llm", "agentic-ai", "rag", "ai-observability", "model-lifecycle", "ml-platforms"],
-    "featuredProjectIds": ["rai-tooling", "rai-governance-architecture", "jdf-ai-platform", "aquaeasy"],
-    "achievementIds": ["rai-lifecycle-frameworks", "governance-forums", "aquaeasy-delivery", "standard-jobs-appreciation"],
-    "resumeId": "ai-leadership",
-    "seo": {
-      "title": "AI Leadership — Responsible AI, Agentic AI and Governance",
-      "description": "Pritish Chandak's AI leadership: Responsible AI, AI governance, agentic AI and RAG platforms, model lifecycle standards and enterprise AI adoption."
+      "description": "Pritish Chandak's technology solution architecture: LLM/RAG and agent design, fine-tuning, evaluation, observability, guardrails, reference architectures, cloud-native delivery and sovereign AI controls."
     }
   },
   {

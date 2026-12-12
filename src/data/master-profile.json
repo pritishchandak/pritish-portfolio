@@ -25,8 +25,8 @@
     "id": "pritish-chandak",
     "name": "Pritish B. Chandak",
     "displayName": "Pritish Chandak",
-    "headline": "Technology & Product Strategy Leader",
-    "tagline": "Enterprise Architecture | AI | Digital Transformation | Cloud | Platform Engineering",
+    "headline": "AI Technology Product & Strategy Leader",
+    "tagline": "AI Product Strategy | Responsible AI | LLM/RAG Platforms | Enterprise Architecture | Digital Transformation",
     "yearsOfExperience": "~20 years",
     "location": "India (open to global opportunities)",
     "email": "pritish.chandak@gmail.com",
@@ -35,8 +35,8 @@
       "github": "https://github.com/pritishchandak"
     },
     "photo": "images/profile.jpg",
-    "summary": "Technology and product leader with approximately 20 years of experience across technical product management, solution and enterprise architecture, Responsible AI, cloud and data engineering, and digital transformation. Has delivered in banking and financial services, manufacturing, automotive and aviation contexts, with onsite and global-team experience in Singapore, Japan, the UK and India.",
-    "valueProposition": "Turns AI and data strategy into governance-ready, production-deployed solutions, bridging Responsible AI policy, solution architecture and delivery leadership, with deep multi-cloud experience across Azure, AWS and Databricks.",
+    "summary": "AI Technology Product and Strategy Leader with approximately 20 years of experience across technical product management, solution and enterprise architecture, Responsible AI, LLM/RAG platforms, cloud and data engineering, and digital transformation. Defines customer-led AI product intent, validates technology feasibility and adoption readiness, and translates strategy into production-deployed outcomes across banking and financial services, manufacturing, automotive and aviation contexts.",
+    "valueProposition": "Combines AI product strategy and customer experience design with hands-on architecture and technology feasibility: defining AI accuracy, cost and governance targets; adopting GenAI, RAG, agents and automation in production; managing safety, security, privacy and model risk; and building AI-first processes that increase people productivity and enable business model transformation.",
     "sources": ["rai-resume", "tech-cv", "solution-cv"]
   },
   "industries": [

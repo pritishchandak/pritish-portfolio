@@ -56,9 +56,9 @@ export function Navigation() {
             type="button"
             onClick={toggleTheme}
             className="grid h-11 w-11 place-items-center rounded border border-white/20 text-mist transition hover:border-sky hover:text-sky"
-            aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+            aria-label={theme === "dark" ? "Switch to light theme" : "Switch to moon theme"}
           >
-            {theme === "dark" ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+            {theme === "dark" ? <Moon size={18} aria-hidden="true" /> : <Sun size={18} aria-hidden="true" />}
           </button>
           <button
             type="button"
